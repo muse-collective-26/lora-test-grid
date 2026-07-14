@@ -18,6 +18,10 @@ A ComfyUI custom node for comparing LoRAs side by side. Give it a model, CLIP, V
 
 - `grid` (`IMAGE`) — a baseline (no-LoRA) tile plus one tile per active LoRA slot, labeled with filename and strength, tiled 3 columns wide.
 
+## Example workflow
+
+[`workflows/LoRA Test Grid.json`](workflows/LoRA%20Test%20Grid.json) — a working setup for a Z-Image-Turbo-style pipeline (UNETLoader/CLIPLoader/VAELoader → LoRA Test Grid → Preview Image), plus a Load Image node for dropping in a dataset/reference photo to compare against the grid output.
+
 ## Notes
 
 - Reuses ComfyUI's own core node classes internally (`LoraLoader`, `CLIPTextEncode`, `common_ksampler`, `VAEDecode`), so it should stay compatible as ComfyUI updates.

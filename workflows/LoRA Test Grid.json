@@ -1,0 +1,538 @@
+{
+  "id": "b111aa96-1ca9-4ddb-b907-9ffb0cf10299",
+  "revision": 0,
+  "last_node_id": 11,
+  "last_link_id": 19,
+  "nodes": [
+    {
+      "id": 10,
+      "type": "LoadImage",
+      "pos": [
+        1696.9570094437672,
+        -5.3853105464210635
+      ],
+      "size": [
+        492.00389404917837,
+        579.9765780869402
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "ChatGPT Image Jul 13, 2026, 01_15_23 PM.png",
+        "image"
+      ],
+      "color": "#EB6E33FF"
+    },
+    {
+      "id": 5,
+      "type": "PreviewImage",
+      "pos": [
+        1118.503458737491,
+        -5.3853105464210635
+      ],
+      "size": [
+        549.4087369161587,
+        622.1277498935838
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [],
+      "color": "#EB6E33FF"
+    },
+    {
+      "id": 9,
+      "type": "LoraTestGrid",
+      "pos": [
+        581.1353878359608,
+        -3.6542845303513047
+      ],
+      "size": [
+        519.2166102591783,
+        656
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 16
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 17
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "grid",
+          "type": "IMAGE",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraTestGrid",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "zxq_marilyn,",
+        "A woman with platinum-blonde vintage waved curls, fair porous skin, green eyes with sharp winged black eyeliner, and deep red matte lipstick, a small beauty mark above the right corner of her mouth, sits on a tufted cream velvet chaise lounge in an old Hollywood studio dressing room, wearing a strapless ivory satin gown with a fitted bodice and draped fabric pooling at her hips, a diamond drop earring catching the light, one arm draped along the back of the chaise and the other resting in her lap holding a long cigarette holder; she looks back over her shoulder toward the camera with parted lips and a soft, knowing smile; the lighting is classic Hollywood glamour — a large soft key light from camera-left wrapping her face and shoulders, a subtle fill from the right to keep shadows soft, and a hair light from above-behind creating a bright rim on her curls; behind her, out of focus, a vanity mirror ringed with warm bulbs and a rack of fur stoles are visible in soft bokeh; shot on a medium-format camera with an 100mm lens at f/2.8, fine grain, satin fabric sheen and individual curl texture rendered crisply, soft cinematic contrast, warm color grade reminiscent of 1950s Technicolor portraiture.",
+        "16:9  (1344x768)",
+        42,
+        "fixed",
+        8,
+        1,
+        "euler",
+        "simple",
+        false,
+        0.6,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        1,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        0.9,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        0.8,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        0.7,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        0.6,
+        "Maralyn\\Maralyn V1_000003500.safetensors",
+        0.5
+      ],
+      "color": "#EB6E33FF"
+    },
+    {
+      "id": 6,
+      "type": "f1df6467-2188-4baf-8f1c-b31147ce4b6a",
+      "pos": [
+        261.75270061340257,
+        -3.6542845303513047
+      ],
+      "size": [
+        281.63441946041905,
+        233.91496933778703
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            17
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [
+          [
+            "2",
+            "unet_name"
+          ],
+          [
+            "3",
+            "clip_name"
+          ],
+          [
+            "4",
+            "vae_name"
+          ]
+        ],
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [],
+      "color": "#EB6E33FF"
+    },
+    {
+      "id": 11,
+      "type": "Note",
+      "pos": [
+        1724.7362793599477,
+        -175.8745996679016
+      ],
+      "size": [
+        436.44535421681735,
+        120.50411783016514
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "Use the Load Image Node to add one of your dataset images or ref face image. You can then comapre against the Test Grid output."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    }
+  ],
+  "links": [
+    [
+      16,
+      6,
+      0,
+      9,
+      0,
+      "MODEL"
+    ],
+    [
+      17,
+      6,
+      1,
+      9,
+      1,
+      "CLIP"
+    ],
+    [
+      18,
+      6,
+      2,
+      9,
+      2,
+      "VAE"
+    ],
+    [
+      19,
+      9,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "f1df6467-2188-4baf-8f1c-b31147ce4b6a",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 11,
+          "lastLinkId": 19,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Models",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -101.35629105720965,
+            96.10999677035741,
+            128,
+            48
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            437.8084237833687,
+            66.10999677035741,
+            128,
+            108
+          ]
+        },
+        "inputs": [],
+        "outputs": [
+          {
+            "id": "e2b53791-6a91-4b0e-8f13-5f70a9115f71",
+            "name": "MODEL",
+            "type": "MODEL",
+            "linkIds": [
+              1
+            ],
+            "localized_name": "MODEL",
+            "pos": [
+              461.8084237833687,
+              90.10999677035741
+            ]
+          },
+          {
+            "id": "8eb16e44-02aa-45fc-b804-d6b75ad3d620",
+            "name": "CLIP",
+            "type": "CLIP",
+            "linkIds": [
+              2
+            ],
+            "localized_name": "CLIP",
+            "pos": [
+              461.8084237833687,
+              110.10999677035741
+            ]
+          },
+          {
+            "id": "07fceacc-66d5-4f2b-b418-7ca366d530cd",
+            "name": "VAE",
+            "type": "VAE",
+            "linkIds": [
+              3
+            ],
+            "localized_name": "VAE",
+            "pos": [
+              461.8084237833687,
+              130.1099967703574
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 2,
+            "type": "UNETLoader",
+            "pos": [
+              107.80842378336871,
+              -36.34481465661221
+            ],
+            "size": [
+              270,
+              82
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  1
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.27.0",
+              "Node name for S&R": "UNETLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.8"
+              }
+            },
+            "widgets_values": [
+              "z_image_turbo_int8_convrot.safetensors",
+              "default"
+            ]
+          },
+          {
+            "id": 3,
+            "type": "CLIPLoader",
+            "pos": [
+              94.78398388147424,
+              89.01541939912109
+            ],
+            "size": [
+              270,
+              106
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  2
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.27.0",
+              "Node name for S&R": "CLIPLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.8"
+              }
+            },
+            "widgets_values": [
+              "qwen_3_4b.safetensors",
+              "lumina2",
+              "default"
+            ]
+          },
+          {
+            "id": 4,
+            "type": "VAELoader",
+            "pos": [
+              86.64370894279035,
+              248.56480819732707
+            ],
+            "size": [
+              270,
+              58
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  3
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.27.0",
+              "Node name for S&R": "VAELoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.8"
+              }
+            },
+            "widgets_values": [
+              "ae.safetensors"
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 1,
+            "origin_id": 2,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 2,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 3,
+            "origin_id": 4,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "VAE"
+          }
+        ],
+        "extra": {
+          "ue_links": [],
+          "links_added_by_ue": []
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ue_links": [],
+    "ds": {
+      "scale": 0.9229599817706413,
+      "offset": [
+        234.44173913724532,
+        469.7438953846773
+      ]
+    },
+    "links_added_by_ue": [],
+    "frontendVersion": "1.45.20",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
