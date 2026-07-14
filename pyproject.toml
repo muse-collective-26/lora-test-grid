@@ -2,4 +2,13 @@
 name = "lora-test-grid"
 description = "Runs a shared prompt against a base model and up to 6 LoRAs (with optional master-strength override), tiling the results into one labeled comparison grid."
 version = "1.0.0"
+license = { file = "LICENSE" }
 dependencies = ["pillow", "numpy"]
+
+[project.urls]
+Repository = "https://github.com/muse-collective-26/lora-test-grid"
+
+[tool.comfy]
+PublisherId = "muse-collective"
+DisplayName = "LoRA Test Grid"
+Icon = ""
