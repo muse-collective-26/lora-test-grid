@@ -1,0 +1,5 @@
+[project]
+name = "lora-test-grid"
+description = "Runs a shared prompt against a base model and up to 6 LoRAs (with optional master-strength override), tiling the results into one labeled comparison grid."
+version = "1.0.0"
+dependencies = ["pillow", "numpy"]
